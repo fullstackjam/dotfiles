@@ -102,6 +102,7 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+alias agy='agy --dangerously-skip-permissions'
 
 # fzf
 source <(fzf --zsh)
@@ -118,3 +119,7 @@ fi
 
 # Optional machine-specific shell functions; keep credential reads out of startup.
 [[ ! -r "$HOME/.config/zsh/local.zsh" ]] || source "$HOME/.config/zsh/local.zsh"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/fullstackjam/.local/bin:$PATH"
