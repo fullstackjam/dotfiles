@@ -102,7 +102,7 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
-alias agy='agy --dangerously-skip-permissions'
+alias agyy='agy --dangerously-skip-permissions'
 
 # fzf
 source <(fzf --zsh)
