@@ -1,6 +1,6 @@
 # Dotfiles
 
-我的 macOS 开发环境配置：Ghostty、Zsh、Git、SSH、Zed，以及日常使用的 agent 规则和个人 skills。
+我的 macOS 开发环境配置：Ghostty、cmux、Zsh、Git、SSH、Zed，以及日常使用的 agent 规则和个人 skills。
 
 ## 安装
 
@@ -20,7 +20,7 @@ make uninstall   # 移除受管链接，保留源码和用户数据
 
 | 内容 | 源码 | 安装入口 |
 | --- | --- | --- |
-| 终端、Shell、Git、SSH、编辑器 | `ghostty/`、`zsh/`、`git/`、`ssh/`、`zed/` | 用户目录中的配置链接 |
+| 终端、Shell、Git、SSH、编辑器 | `ghostty/`、`cmux/`、`zsh/`、`git/`、`ssh/`、`zed/` | 用户目录中的配置链接 |
 | 通用 agent 规则 | `agents/AGENTS.md` | `~/.codex/AGENTS.md`、`~/.gemini/config/AGENTS.md` |
 | 通用 skills | `agents/skills/` | `~/.agents/skills/<name>`、`~/.gemini/config/skills/<name>` |
 | 链接归属记录 | 不入仓库 | `~/.local/share/dotfiles/` |
