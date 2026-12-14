@@ -104,6 +104,7 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias agyy='agy --dangerously-skip-permissions'
 alias ccy='claude --dangerously-skip-permissions'
+alias cxy='codex --dangerously-bypass-approvals-and-sandbox'
 
 # fzf
 source <(fzf --zsh)
