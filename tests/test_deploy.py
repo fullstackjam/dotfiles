@@ -34,7 +34,7 @@ class DeployTests(unittest.TestCase):
         root = Path(self.temp.name).resolve()
         self.repo = root / "repo"
         self.repo.mkdir()
-        for name in ["git", "ssh", "zsh", "ghostty", "cmux", "zed", "scripts"]:
+        for name in ["git", "ssh", "zsh", "ghostty", "zed", "scripts"]:
             shutil.copytree(SOURCE / name, self.repo / name, symlinks=True)
         subprocess.run(["git", "init", "--quiet", str(self.repo)], check=True)
         self.target = root / "home"
@@ -67,7 +67,7 @@ class DeployTests(unittest.TestCase):
         self.assertEqual((self.target / ".claude/CLAUDE.md").resolve(), self.repo / "agents/AGENTS.md")
         self.assertEqual((self.target / ".codex/AGENTS.md").resolve(), self.repo / "agents/AGENTS.md")
         self.assertEqual((self.target / ".gemini/config/AGENTS.md").resolve(), self.repo / "agents/AGENTS.md")
-        self.assertEqual((self.target / ".config/cmux/cmux.json").resolve(), self.repo / "cmux/.config/cmux/cmux.json")
+        self.assertEqual((self.target / ".config/ghostty/config").resolve(), self.repo / "ghostty/.config/ghostty/config")
         self.assertFalse((self.target / ".local/share/dotfiles/AGENTS.md").exists())
         state = self.target / ".agents/state/owned.json"
         state.parent.mkdir()
@@ -83,7 +83,7 @@ class DeployTests(unittest.TestCase):
         self.assertTrue(state.exists())
         self.assertTrue(user_skill.exists())
         self.assertFalse((self.target / ".gitconfig").is_symlink())
-        self.assertFalse((self.target / ".config/cmux/cmux.json").is_symlink())
+        self.assertFalse((self.target / ".config/ghostty/config").is_symlink())
         self.assertFalse((self.target / ".codex/AGENTS.md").is_symlink())
         self.assertFalse((self.target / ".gemini/config/AGENTS.md").is_symlink())
         self.assertFalse((self.target / ".claude/CLAUDE.md").is_symlink())
