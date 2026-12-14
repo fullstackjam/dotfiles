@@ -103,6 +103,7 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias agyy='agy --dangerously-skip-permissions'
+alias ccy='claude --dangerously-skip-permissions'
 
 # fzf
 source <(fzf --zsh)
