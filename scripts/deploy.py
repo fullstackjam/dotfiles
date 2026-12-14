@@ -13,8 +13,8 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = ["git", "ssh", "zsh", "ghostty", "cmux", "zed"]
-INSTRUCTION_LINKS = (".codex/AGENTS.md", ".gemini/config/AGENTS.md")
-SKILL_ROOTS = (".agents/skills", ".gemini/config/skills")
+INSTRUCTION_LINKS = (".codex/AGENTS.md", ".gemini/config/AGENTS.md", ".claude/CLAUDE.md")
+SKILL_ROOTS = (".agents/skills", ".gemini/config/skills", ".claude/skills")
 
 
 def run(*args):

@@ -4,7 +4,7 @@
 
 ## 安装
 
-先准备 Python 3、GNU Stow，以及配置中使用的 Oh My Zsh、fzf、zoxide 和 pyenv。
+先准备 Python 3 和 Oh My Zsh，再用 `brew bundle` 安装 `Brewfile` 中的命令行工具。
 本仓库只管理配置，不代替软件安装、账号登录或凭据管理。
 
 ```bash
@@ -14,15 +14,15 @@ make test        # 临时 HOME 中验证安装、迁移、重复执行和卸载
 make uninstall   # 移除受管链接，保留源码和用户数据
 ```
 
-`Brewfile` 补充列出本仓库需要的 Stow、uv 和 Bun；基础软件由现有机器初始化流程准备。
+`Brewfile` 列出安装器和 Shell 配置用到的工具（Stow、fzf、zoxide、pyenv、uv、Bun）；Oh My Zsh 插件和其他软件由机器初始化流程准备。
 
 ## 配置来源
 
 | 内容 | 源码 | 安装入口 |
 | --- | --- | --- |
 | 终端、Shell、Git、SSH、编辑器 | `ghostty/`、`cmux/`、`zsh/`、`git/`、`ssh/`、`zed/` | 用户目录中的配置链接 |
-| 通用 agent 规则 | `agents/AGENTS.md` | `~/.codex/AGENTS.md`、`~/.gemini/config/AGENTS.md` |
-| 通用 skills | `agents/skills/` | `~/.agents/skills/<name>`、`~/.gemini/config/skills/<name>` |
+| 通用 agent 规则 | `agents/AGENTS.md` | `~/.codex/AGENTS.md`、`~/.gemini/config/AGENTS.md`、`~/.claude/CLAUDE.md` |
+| 通用 skills | `agents/skills/` | `~/.agents/skills/<name>`、`~/.gemini/config/skills/<name>`、`~/.claude/skills/<name>` |
 | 链接归属记录 | 不入仓库 | `~/.local/share/dotfiles/` |
 | agent 运行状态 | 不入仓库 | `~/.agents/state/` |
 

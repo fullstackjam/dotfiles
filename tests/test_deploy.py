@@ -63,6 +63,8 @@ class DeployTests(unittest.TestCase):
         self.assertFalse((self.target / ".agents").is_symlink())
         self.assertEqual(len(list((self.target / ".agents/skills").iterdir())), 3)
         self.assertEqual(len(list((self.target / ".gemini/config/skills").iterdir())), 3)
+        self.assertEqual(len(list((self.target / ".claude/skills").iterdir())), 3)
+        self.assertEqual((self.target / ".claude/CLAUDE.md").resolve(), self.repo / "agents/AGENTS.md")
         self.assertEqual((self.target / ".codex/AGENTS.md").resolve(), self.repo / "agents/AGENTS.md")
         self.assertEqual((self.target / ".gemini/config/AGENTS.md").resolve(), self.repo / "agents/AGENTS.md")
         self.assertEqual((self.target / ".config/cmux/cmux.json").resolve(), self.repo / "cmux/.config/cmux/cmux.json")
@@ -84,6 +86,8 @@ class DeployTests(unittest.TestCase):
         self.assertFalse((self.target / ".config/cmux/cmux.json").is_symlink())
         self.assertFalse((self.target / ".codex/AGENTS.md").is_symlink())
         self.assertFalse((self.target / ".gemini/config/AGENTS.md").is_symlink())
+        self.assertFalse((self.target / ".claude/CLAUDE.md").is_symlink())
+        self.assertFalse((self.target / ".claude/skills/op-vault").is_symlink())
         self.assertEqual(source_before, snapshot(self.repo))
 
     def test_migrate_existing_directory_link_and_agent_entries(self):
