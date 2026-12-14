@@ -24,9 +24,6 @@ Thumbs.db
 *.backup
 *.orig
 
-# Temporary review clones
-.agent-reach-review/
-
 # Local Python tooling
 __pycache__/
 *.pyc
