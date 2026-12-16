@@ -49,3 +49,5 @@ SSH 和 Zsh 支持以下不入仓库的可选本地配置文件：
 ~/.config/zsh/local.zsh
 ~/.config/zsh/local.zshenv
 ```
+
+<!-- claude code review probe, will be closed -->
